@@ -1,9 +1,7 @@
-<img src="config.jpg" alt="Konfiguracja" width="600">
-
-============================================================
+========================================================
  OdbiornikRID_Mx – instrukcja instalacji i uruchomienia
-============================================================
-
+========================================================
+<img src="config.jpg" alt="Konfiguracja" width="600">
 1. INSTALACJA STEROWNIKÓW USB-UART
    - Podłącz ESP32 do komputera kablem USB (z danymi).
    - Otwórz Menedżer urządzeń (Win+X → Menedżer urządzeń).
