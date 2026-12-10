@@ -5,14 +5,11 @@
 1. INSTALACJA STEROWNIKÓW USB-UART
    - Podłącz ESP32 do komputera kablem USB (z danymi).
    - Otwórz Menedżer urządzeń (Win+X → Menedżer urządzeń).
-   - Jeśli pojawi się "Nieznane urządzenie" lub "CP210x"/"CH340":
-     * Dla CP210x: zainstaluj tools/CP210x_Universal_Windows_Driver.zip
-     * Dla CH340:  uruchom tools/CH341SER.EXE
    - Po instalacji pojawi się port COMx (np. COM5).
 
 2. FLASHOWANIE ESP32 (flash_download_tool_3.9.11.exe)
    - Uruchom tools/flash_download_tool_3.9.11.exe
-   - Chip Type:  ESP32-C3 (lub ESP32-C5 – zależnie od modułu)
+   - Chip Type:  ESP32-C3 
    - WorkMode:   Develop
    - LoadMode:   UART
    - Kliknij OK.
@@ -20,14 +17,14 @@
    Ustawienia:
      COM:              COMx (ten z Menedżera urządzeń)
      BAUD:             921600
-     Flash SPI Speed:  80MHz
+     Flash SPI Speed:  40MHz
      Flash SPI Mode:   DIO
      Flash Size:       4MB
 
    Pliki i adresy (kliknij "..." i wpisz adres):
      1) firmware/bootloader.bin          -> 0x0
-     2) firmware/partition-table.bin     -> 0x8000
-     3) firmware/odbiornik_c5.bin        -> 0x10000
+     2) firmware/partition.bin           -> 0x8000
+     3) firmware/odbiornik_c3.bin        -> 0x10000
 
    Zaznacz checkboxy przy każdym wierszu.
    Kliknij START.
