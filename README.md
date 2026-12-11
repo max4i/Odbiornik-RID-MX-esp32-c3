@@ -65,6 +65,7 @@
    - INSTRUKCJA.txt                       – ten plik
 
 ============================================================
+
 DODANO
 
 <img src="1.jpg" alt="stl" width="600">
