@@ -1,4 +1,5 @@
 ========================================================
+
  OdbiornikRID_Mx – instrukcja instalacji i uruchomienia
  
 <img src="py.jpg" alt="py" width="1200">
@@ -69,3 +70,6 @@
 DODANO
 
 <img src="1.jpg" alt="stl" width="600">
+<img src="2.jpg" alt="stl" width="600">
+<img src="3.jpg" alt="stl" width="600">
+<img src="4.jpg" alt="stl" width="600">
